@@ -1,0 +1,5 @@
+# Ignore all PNG files - will be distributed via GitHub Release
+PNG/*.png
+
+# Keep the PNG directory structure
+!PNG/.gitkeep
